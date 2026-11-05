@@ -390,13 +390,13 @@ end
 local sparks = Sprite()
 sparks.ComesFrom = ComesFrom.Shape
 sparks.Formation = heartRing
+sparks.Spread = 24
 ```
 
 ![Sprites coming from a ring of hearts](images/script-heart-ring.png)
 
-A layer's `Spread` sets how big its shape is, and it starts at 0. As written,
-this example's ring stays a point. The picture adds `sparks.Spread = 24`, with
-more sprites held in place.
+A layer's `Spread` sets how big its shape is, and it starts at 0, so set it or
+the ring stays a point. The picture also holds more sprites in place.
 
 **Try it in-game:** Effects → Edit as code → ? → **Shapes.New**, then paste
 this.
