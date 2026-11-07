@@ -1,7 +1,6 @@
 Player Model Selector is an addon for s&box's Sandbox. Every player can wear any
 rigged humanoid model, change how it looks, put effects on it and design their
-weapons. Everyone on the server sees it.
-
+weapons.
 ![A model wearing effects](images/home-hero.gif)
 
 New here? Read [Getting started](Getting-started), then [Concepts](Concepts).
